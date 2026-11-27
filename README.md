@@ -1,4 +1,4 @@
-# ¡Hola! Soy Xocell 👋
+# ¡Hola! Soy Jocell 👋
 
 Desarrollo plugins para servidores de Minecraft.
 
@@ -8,7 +8,6 @@ Desarrollo plugins para servidores de Minecraft.
 - Gestión y configuración de servidores
 
 ## 📌 En qué ando
-- Protección de regiones
 - NPCs y sistemas de interacción
 
 ## 📬 Contacto
