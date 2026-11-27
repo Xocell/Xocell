@@ -1,4 +1,4 @@
-# ¡Hola! Soy Jocell 👋
+# ¡Hola! Soy Jowell 👋
 
 Desarrollo plugins para servidores de Minecraft.
 
