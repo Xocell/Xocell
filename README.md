@@ -1,16 +1,15 @@
-## Hi there 👋
+# ¡Hola! Soy Xocell 👋
 
-<!--
-**Xocell/Xocell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollo plugins para servidores de Minecraft.
 
-Here are some ideas to get you started:
+## 🛠️ Con qué trabajo
+- Java
+- Spigot / Paper API
+- Gestión y configuración de servidores
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 En qué ando
+- Protección de regiones
+- NPCs y sistemas de interacción
+
+## 📬 Contacto
+Abre un issue en cualquiera de mis repos.
